@@ -1,7 +1,8 @@
+==================================================================================================
 Elemental Formation No-Derivatives Non-Commercial Carbon License, Version 1.0 (EF-NDNC-Carbon 1.0)
-=========================================================================================================
+==================================================================================================
 
-Canonical URL: https://storage.canonique.co/licenses/ef-ndnc-carbon/1.0/LICENSE-1.0.txt
+:Metadata: Canonical URL: https://storage.canonique.co/licenses/ef-ndnc-carbon/1.0/LICENSE-1.0.txt
 
 Copyright (c) <YEAR> <COPYRIGHT HOLDER>
 
@@ -68,12 +69,14 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIG
 7. Future Versions, Severability, and Canonical Language
 --------------------------------------------------------
 
-If the copyright holder designates the Software under LicenseRef-EF-NDNC-Carbon-1.0-or-later, You may, at Your option, follow the terms and conditions either of this Version 1.0 or of any later version published by the license steward.
+If the Software specifies that this Version 1.0 of this License "or any later version" applies to it, You may, at Your option, follow the terms and conditions either of this Version 1.0 or of any later version published by the license steward.
 
 If any provision of this License is held invalid or unenforceable under applicable law, that provision shall be limited or reformed to the minimum extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.
 
 The English (en-US) version of this License is the sole canonical and legally binding text. Any translation is provided for convenience only and has no legal effect in the event of a discrepancy.
 
 ----
+
 License of this license text: CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/).
+
 You may replace <YEAR> and <COPYRIGHT HOLDER> when adopting this License for a work; no other modifications to the license text are permitted.

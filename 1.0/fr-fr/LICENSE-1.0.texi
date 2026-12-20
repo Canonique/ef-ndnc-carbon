@@ -1,6 +1,9 @@
 \input texinfo
 @setfilename ef-ndnc-carbon-1.0-fr-fr.info
 @settitle Elemental Formation No-Derivatives Non-Commercial Carbon License, Version 1.0 (EF-NDNC-Carbon 1.0)
+@documentlanguage fr
+@documentencoding UTF-8
+
 @node Top
 @top Elemental Formation No-Derivatives Non-Commercial Carbon License, Version 1.0 (EF-NDNC-Carbon 1.0)
 
@@ -10,7 +13,7 @@ AVERTISSEMENT : Ce texte est une traduction officielle en français (fr-FR) four
 
 Copyright (c) <ANNÉE> <TITULAIRE DES DROITS D'AUTEUR>
 
-@section 1. Définitions
+@unnumberedsec 1. Définitions
 
 « Forme source » désigne la forme privilégiée pour apporter des modifications au Logiciel, y compris, sans s'y limiter, le code source lisible par l'humain, les sources de documentation, les scripts de construction et les fichiers de configuration. Un code délibérément obscurci ou des formes intermédiaires telles que la sortie d'un préprocesseur ou d'un traducteur ne constituent pas une Forme source.
 
@@ -28,7 +31,7 @@ Copyright (c) <ANNÉE> <TITULAIRE DES DROITS D'AUTEUR>
 
 « Vous » (ou « Votre ») désigne toute personne physique ou morale exerçant les autorisations accordées par la présente Licence.
 
-@section 2. Concession de licence de droit d'auteur, restrictions d'absence d'œuvres dérivées et non commerciale, et Contributions
+@unnumberedsec 2. Concession de licence de droit d'auteur, restrictions d'absence d'œuvres dérivées et non commerciale, et Contributions
 
 (a) Concession de droit d'auteur. Sous réserve des termes et conditions de la présente Licence, chaque Contributeur Vous accorde par les présentes une licence de droit d'auteur perpétuelle, mondiale, non exclusive, gratuite, sans redevance et irrévocable pour utiliser, compiler, exécuter, copier, reproduire, afficher publiquement, exécuter publiquement et distribuer à l'identique sous Forme source ou sous Forme objet des copies non modifiées du Logiciel, uniquement à des fins non commerciales (à l'exclusion de toute Utilisation commerciale). Vous pouvez lier ou regrouper le Logiciel non modifié avec une autre œuvre non commerciale, à condition que le Logiciel lui-même ne soit pas modifié et que l'utilisation combinée ne constitue pas une Utilisation commerciale.
 
@@ -38,7 +41,7 @@ Copyright (c) <ANNÉE> <TITULAIRE DES DROITS D'AUTEUR>
 
 (d) Soumission de Contributions. Sauf indication explicite contraire de Votre part, toute Contribution que Vous soumettez intentionnellement au Concédant pour inclusion dans le Logiciel est placée sous les termes et conditions de la présente Licence, sans aucune condition supplémentaire. La soumission d'une Contribution n'emporte pas cession de la titularité du droit d'auteur ; Vous conservez la propriété de Votre Contribution et garantissez uniquement que Vous disposez de l'autorité nécessaire pour accorder les licences prévues aux présentes. Le Concédant n'est soumis à aucune obligation d'examiner, d'accepter ou d'intégrer une Contribution, et les licences de droit d'auteur et de brevet accordées par un Contributeur au titre d'une Contribution prennent effet dès son intégration dans le Logiciel ou sa distribution par le Contributeur sous la présente Licence.
 
-@section 3. Conditions
+@unnumberedsec 3. Conditions
 
 La redistribution et l'utilisation non commerciales du Logiciel non modifié, sous Forme source ou sous Forme objet, sont autorisées sous réserve du respect des conditions suivantes :
 
@@ -48,32 +51,34 @@ La redistribution et l'utilisation non commerciales du Logiciel non modifié, so
 
 (c) Toutes les redistributions du Logiciel sous Forme objet doivent reproduire la mention de droit d'auteur ci-dessus, la présente liste de conditions, les restrictions d'absence d'œuvres dérivées et non commerciale, les dispositions relatives aux brevets, les clauses de non-approbation et les exclusions de la présente Licence dans la documentation et/ou les autres supports fournis avec la distribution.
 
-@section 4. Concession de licence de brevet et réciprocité défensive
+@unnumberedsec 4. Concession de licence de brevet et réciprocité défensive
 
 (a) Concession de brevet. Sous réserve des termes et conditions de la présente Licence, chaque Contributeur Vous accorde par les présentes une licence de brevet perpétuelle, mondiale, non exclusive, gratuite, sans redevance et irrévocable (sauf dans le cas prévu à l'article 4(b)) pour fabriquer, faire fabriquer, utiliser, importer et transférer de toute autre manière le Logiciel non modifié uniquement à des fins non commerciales (à l'exclusion de toute Utilisation commerciale), cette licence s'appliquant uniquement aux revendications de brevet susceptibles d'être concédées sous licence par ce Contributeur qui sont nécessairement contrefaites par sa ou ses Contributions seules ou par la combinaison de sa ou ses Contributions avec le Logiciel auquel elles ont été soumises.
 
 (b) Réciprocité défensive en matière de brevets. Si Vous engagez une action en contrefaçon de brevet contre toute entité en alléguant que le Logiciel ou une Contribution intégrée au Logiciel constitue une contrefaçon directe ou indirecte de brevet (autre qu'une demande reconventionnelle ou croisée défensive formulée en réponse à une action en contrefaçon de brevet engagée contre Vous), alors toutes les licences de brevet qui Vous ont été accordées au titre de la présente Licence pour ce Logiciel prennent fin à la date d'introduction de cette action.
 
-@section 5. Non-approbation
+@unnumberedsec 5. Non-approbation
 
 Ni le nom du titulaire des droits d'auteur ni les noms de ses contributeurs, du groupe de développeurs ou de l'organisation ne peuvent être utilisés pour approuver ou promouvoir des produits incorporant ce Logiciel ou distribués avec celui-ci sans autorisation écrite préalable et spécifique. Aucune disposition de la présente Licence n'accorde de droit sur les marques de fabrique, marques de service ou logos.
 
-@section 6. Exclusion de garantie et limitation de responsabilité
+@unnumberedsec 6. Exclusion de garantie et limitation de responsabilité
 
 DANS TOUTE LA MESURE PERMISE PAR LA LOI APPLICABLE, LE LOGICIEL EST FOURNI « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS, SANS S'Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE, D'ADÉQUATION À UN USAGE PARTICULIER, DE TITRE ET D'ABSENCE DE CONTREFAÇON.
 
 DANS TOUTE LA MESURE PERMISE PAR LA LOI APPLICABLE, LE TITULAIRE DES DROITS D'AUTEUR, LES CONTRIBUTEURS, LE GROUPE DE DÉVELOPPEURS OU L'ORGANISATION NE POURRONT EN AUCUN CAS ÊTRE TENUS RESPONSABLES DE TOUT DOMMAGE DIRECT, INDIRECT, ACCESSOIRE, SPÉCIAL, EXEMPLAIRE OU CONSÉCUTIF (Y COMPRIS, SANS S'Y LIMITER, L'ACQUISITION DE BIENS OU SERVICES DE SUBSTITUTION, LA PERTE D'UTILISATION, DE DONNÉES OU DE BÉNÉFICES, OU L'INTERRUPTION D'ACTIVITÉ), QUELLE QU'EN SOIT LA CAUSE ET QUELLE QUE SOIT LA THÉORIE DE RESPONSABILITÉ, CONTRACTUELLE, STRICTE OU DÉLICTUELLE (Y COMPRIS LA NÉGLIGENCE OU AUTRE), DÉCOULANT DE QUELQUE MANIÈRE QUE CE SOIT DE L'UTILISATION DE CE LOGICIEL, MÊME S'ILS ONT ÉTÉ AVISÉS DE LA POSSIBILITÉ D'UN TEL DOMMAGE.
 
-@section 7. Versions ultérieures, divisibilité et langue canonique
+@unnumberedsec 7. Versions ultérieures, divisibilité et langue canonique
 
-Si le titulaire des droits d'auteur désigne le Logiciel sous LicenseRef-EF-NDNC-Carbon-1.0-or-later, Vous pouvez, à Votre choix, suivre les termes et conditions soit de la présente Version 1.0, soit de toute version ultérieure publiée par le responsable de la licence.
+Si le Logiciel précise que la présente Version 1.0 de la présente Licence « ou toute version ultérieure » s'y applique, Vous pouvez, à Votre choix, suivre les termes et conditions soit de la présente Version 1.0, soit de toute version ultérieure publiée par le responsable de la licence.
 
 Si une disposition quelconque de la présente Licence est jugée invalide ou inapplicable en vertu de la loi applicable, cette disposition sera limitée ou reformulée dans la stricte mesure nécessaire pour la rendre applicable, et les autres dispositions resteront pleinement en vigueur.
 
 La version anglaise (en-US) de la présente Licence est le seul texte canonique et juridiquement contraignant. Toute traduction est fournie uniquement à titre informatif et n'a aucun effet juridique en cas de divergence.
 
 @sp 1
+
 Licence du présent texte de licence : CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/).
+
 Vous pouvez remplacer <ANNÉE> et <TITULAIRE DES DROITS D'AUTEUR> lors de l'adoption de la présente Licence pour une œuvre ; aucune autre modification du texte de la licence n'est autorisée.
 
 @bye

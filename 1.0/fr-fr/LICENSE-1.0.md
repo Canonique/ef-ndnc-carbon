@@ -1,10 +1,10 @@
 # Elemental Formation No-Derivatives Non-Commercial Carbon License, Version 1.0 (EF-NDNC-Carbon 1.0)
 
-URL canonique : https://storage.canonique.co/licenses/ef-ndnc-carbon/1.0/LICENSE-1.0.txt
+- URL canonique : https://storage.canonique.co/licenses/ef-ndnc-carbon/1.0/LICENSE-1.0.txt
 
-AVERTISSEMENT : Ce texte est une traduction officielle en français (fr-FR) fournie à titre informatif uniquement. La version anglaise (en-US) est le seul texte canonique et juridiquement contraignant en cas de divergence.
+> **AVERTISSEMENT : Ce texte est une traduction officielle en français (fr-FR) fournie à titre informatif uniquement. La version anglaise (en-US) est le seul texte canonique et juridiquement contraignant en cas de divergence.**
 
-Copyright (c) <ANNÉE> <TITULAIRE DES DROITS D'AUTEUR>
+`Copyright (c) <ANNÉE> <TITULAIRE DES DROITS D'AUTEUR>`
 
 ## 1. Définitions
 
@@ -62,12 +62,14 @@ DANS TOUTE LA MESURE PERMISE PAR LA LOI APPLICABLE, LE TITULAIRE DES DROITS D'AU
 
 ## 7. Versions ultérieures, divisibilité et langue canonique
 
-Si le titulaire des droits d'auteur désigne le Logiciel sous LicenseRef-EF-NDNC-Carbon-1.0-or-later, Vous pouvez, à Votre choix, suivre les termes et conditions soit de la présente Version 1.0, soit de toute version ultérieure publiée par le responsable de la licence.
+Si le Logiciel précise que la présente Version 1.0 de la présente Licence « ou toute version ultérieure » s'y applique, Vous pouvez, à Votre choix, suivre les termes et conditions soit de la présente Version 1.0, soit de toute version ultérieure publiée par le responsable de la licence.
 
 Si une disposition quelconque de la présente Licence est jugée invalide ou inapplicable en vertu de la loi applicable, cette disposition sera limitée ou reformulée dans la stricte mesure nécessaire pour la rendre applicable, et les autres dispositions resteront pleinement en vigueur.
 
 La version anglaise (en-US) de la présente Licence est le seul texte canonique et juridiquement contraignant. Toute traduction est fournie uniquement à titre informatif et n'a aucun effet juridique en cas de divergence.
 
 ---
+
 Licence du présent texte de licence : CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/).
+
 Vous pouvez remplacer <ANNÉE> et <TITULAIRE DES DROITS D'AUTEUR> lors de l'adoption de la présente Licence pour une œuvre ; aucune autre modification du texte de la licence n'est autorisée.
